@@ -11,11 +11,9 @@ import {
 
 // --- IMPORT HÌNH NỀN ---
 import pizzaBgImage from "../images/lichsu.jpg";
-// -----------------------
 
-// ==========================================
 // HÀM HỖ TRỢ (UTILS)
-// ==========================================
+
 const formatCurrency = (amount) => {
   return new Intl.NumberFormat("vi-VN", {
     style: "currency",
@@ -97,9 +95,7 @@ const OrderHistoryPage = () => {
       className="min-h-screen w-full bg-cover bg-center bg-fixed flex items-start justify-center py-12 px-4"
       style={{ backgroundImage: `url(${pizzaBgImage})` }}
     >
-      {/* --- OUTER CONTAINER (KHUNG NGOÀI) ---
-          Đã chỉnh: bg-transparent (Trong suốt hoàn toàn), bỏ border, bỏ shadow, bỏ backdrop-blur
-      */}
+
       <div className="max-w-4xl w-full p-4 bg-transparent">
         {/* Tiêu đề: Màu trắng, Đổ bóng đậm để nổi trên nền ảnh */}
         <h1 className="text-4xl font-extrabold text-center text-white mb-10 drop-shadow-[0_2px_2px_rgba(0,0,0,0.8)] uppercase tracking-wide flex items-center justify-center gap-3">

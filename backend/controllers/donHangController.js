@@ -115,11 +115,9 @@ const createOrder = async (req, res) => {
   }
 };
 
-// ... các import giữ nguyên
 
-// ==========================================
 // 2. TẠO URL VNPAY (ĐÃ CHUẨN HÓA)
-// ==========================================
+
 const createVnPayUrl = (req, order) => {
   process.env.TZ = "Asia/Ho_Chi_Minh";
   const date = new Date();
@@ -171,9 +169,9 @@ const createVnPayUrl = (req, order) => {
   return vnpUrl + "?" + querystring.stringify(vnp_Params, { encode: false });
 };
 
-// ==========================================
+
 // 3. XỬ LÝ KẾT QUẢ VNPAY (ĐÃ CHUẨN HÓA)
-// ==========================================
+
 const vnpayReturn = async (req, res) => {
   try {
     let vnp_Params = req.query;
